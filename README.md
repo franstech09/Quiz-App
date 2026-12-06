@@ -13,7 +13,7 @@ A simple anime quiz app, the app allows users to answer 5 basic anime questions.
 1. Clone this repository to your computer:
 
     ```bash
-    git clone https://github.com/jfcaabaydev/Quiz-App
+    git clone https://github.com/franstech09/Quiz-App
     ```
 
 2. Open the project folder:
